@@ -248,6 +248,31 @@ const RECIPES = [
     ],
     notes: "Approximately 2740 calories for whole batch"
   },
+  { 
+    id: "Mami's-Corn-Cake",
+    title: "Mami's Corn Cake",
+    tags: ["Meal"],
+    time: "1.5 hours",
+    serves: "Makes a 9x13 pan of cake",
+    intro: "Delicious sweet and thick corn cake.",
+    ingredients: [
+      "1 cup of corn on the cob OR canned corn",
+      "1 cream style corn can",
+      "1 cup of Arina PAN",
+      "1/2 cup of sugar",
+      "1/2 a block of butter or margarine, preferably from a stick",
+      "3 eggs",
+      "1 cup of milk"
+      
+    ],
+    steps: [
+      "Mix all ingredients in a blender until batter is like a pancake",
+      "Spray the 9x13 pan with PAM and pour in the batter",
+      "Bake at 350 degrees for about 1 hour 5 minutes, until a toothpick comes out clean",
+      "It should have a little brown on top."
+    ],
+    notes: "Around 1900 calories for the whole cake, depends on specific ingredients."
+  },
 
   {
     id: "pan-fried-tofu",
@@ -282,3 +307,24 @@ const RECIPES = [
   }
 
 ];
+
+
+//  { 
+//     id: "pan-fried-tofu",
+//     title: "Pan Fried Tofu",
+//     tags: ["meal"],
+//     time: "1 hour",
+//     serves: "2",
+//     intro: "Tofu lightly fried.",
+//     ingredients: [
+//       "1 package of extra firm tofu",
+//       "Kraft Sweet and Sour sauce",
+//       "Great Value Sweet Chili sauce"
+      
+//     ],
+//     steps: [
+//       "Open the tofu, and press it between plates for about 20-30 minutes",
+//       "Usually takes about 20 minutes to finish cooking."
+//     ],
+//     notes: "Served with 225 calories of white rice, 470 per person (plus any sauce)"
+//   },

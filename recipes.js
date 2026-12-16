@@ -260,7 +260,7 @@ const RECIPES = [
       "1 cream style corn can",
       "1 cup of Arina PAN",
       "1/2 cup of sugar",
-      "1/2 a block of butter or margarine, preferably from a stick",
+      "1/2 a stick of butter or margarine",
       "3 eggs",
       "1 cup of milk"
       

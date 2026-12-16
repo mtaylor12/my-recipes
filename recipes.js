@@ -173,8 +173,9 @@ const RECIPES = [
     ],
     steps: [
       "Mix dry ingredients first, then liquid ones.",
+      "Do not add water unless needed - if needed, start with 2 tbsp cold water",
       "Should be soft and squishy, like thick pancake batter.",
-      "Spoon onto cookie sheet with 1.5 tbsp scoop.",
+      "Spoon onto parchment paper preferably or cookie sheet with 1.5 tbsp scoop.",
       "Do not add water unless necessary",
       "Bake in oven for 10-12 minutes at 350 degrees"
     ],

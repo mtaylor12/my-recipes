@@ -201,7 +201,7 @@ const RECIPES = [
       "Bake for 10-12 minutes",
       "Spoon them on cookie sheet with 1.5 tablespoon scoop."
     ],
-    notes: "These do not need to be flattened - total calories of mix around 1690, if 18 cookies 94 cal. each. ALSO - for fluffier and lower calorie cookies, change the 1/2 cup of peanut butter to 1/4 cup of peanut butter and 1/4 cup of applesauce. Total calories will be 1353, or 677 each."
+    notes: "These do not need to be flattened - total calories of mix around 1690, if 18 cookies 94 cal. each."
   },
 
   {

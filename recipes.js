@@ -191,7 +191,7 @@ const RECIPES = [
     intro: "Yummy oatmeal raisin cookies, gluten free!",
     ingredients: [
       "1/2 cup sugar",
-      "1/2 cup peanut butter",
+      "1/2 cup peanut butter OR for less cal. 1/4 cup peanut butter and 1/4 cup of applesauce  (1353 cal.)",
       "1 egg",
       "1/2 cup raisins",
       "1 cup gluten free oats"
